@@ -1,5 +1,7 @@
 # kyc-triage-agent — agente de triagem KYC/AML
 
+[![CI](https://github.com/lhgomesdev/kyc-triage-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/lhgomesdev/kyc-triage-agent/actions/workflows/ci.yml)
+
 Agente que faz a **triagem preliminar de KYC/AML** (conheça seu cliente / prevenção à lavagem de dinheiro)
 de uma firma de auditoria **fictícia**, a Atalaia Auditores, antes de ela aceitar um cliente novo. Roda
 inteiro local, sem conta de nuvem, e também foi executado de verdade no Google Cloud (BigQuery, Cloud
