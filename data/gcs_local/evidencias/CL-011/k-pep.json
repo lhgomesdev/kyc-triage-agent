@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-K-PEP",
+  "caso_id": "CL-011",
+  "tipo_fonte": "PEP",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Nenhuma correspondência confirmada no snapshot sintético.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

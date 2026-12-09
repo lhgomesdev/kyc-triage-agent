@@ -1,0 +1,48 @@
+{
+  "aviso": "LISTAS SINTETICAS. NAO REPRESENTAM SANCOES, PEPS OU PROCESSOS REAIS.",
+  "sancoes": [
+    {
+      "entrada_id": "SAN-SINT-001",
+      "nome": "Brisa Teste Ltda.",
+      "identificador": "ID-SINTETICO-003",
+      "programa": "PROGRAMA-SINTETICO-A",
+      "vigente_desde": "2025-11-02"
+    }
+  ],
+  "pep": [
+    {
+      "entrada_id": "PEP-SINT-001",
+      "nome": "Pessoa Teste da Silva",
+      "identificador": "ID-PESSOA-SINTETICA-001",
+      "cargo": "Secretária municipal sintética",
+      "posicao_de_controle": false,
+      "vinculo": "Nome idêntico a sócia de Aurora Teste Participações Ltda., sem identificador coincidente."
+    },
+    {
+      "entrada_id": "PEP-SINT-002",
+      "nome": "Pessoa Teste de Souza",
+      "identificador": "ID-PESSOA-SINTETICA-002",
+      "cargo": "Diretora sintética de autarquia",
+      "posicao_de_controle": true,
+      "vinculo": "Administradora de Cume Teste S.A. (ID-SINTETICO-009), identificador coincidente."
+    }
+  ],
+  "processos": [
+    {
+      "entrada_id": "PRO-SINT-001",
+      "nome": "Pedra Teste Ltda.",
+      "identificador": "ID-SINTETICO-012",
+      "natureza": "Cível sintético — disputa contratual",
+      "relacionado_a_lavagem": false
+    }
+  ],
+  "midia": [
+    {
+      "entrada_id": "MID-SINT-001",
+      "nome": "Maré Teste Comércio Exterior Ltda.",
+      "identificador": "ID-SINTETICO-011",
+      "titulo": "Publicação sintética sobre disputa comercial",
+      "confirmado_por_fonte_primaria": false
+    }
+  ]
+}

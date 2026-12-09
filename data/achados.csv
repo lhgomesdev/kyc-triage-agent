@@ -1,0 +1,42 @@
+caso_id,achado_id,tipo_fonte,status_consulta,nivel_achado,consultado_em,trecho,evidencia_id,gcs_uri
+CL-001,A-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-A-CAD,gs://kyc-triagem-demo/evidencias/CL-001/a-cadastro.json
+CL-001,A-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-A-SAN,gs://kyc-triagem-demo/evidencias/CL-001/a-sancoes.json
+CL-001,A-PEP,PEP,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-A-PEP,gs://kyc-triagem-demo/evidencias/CL-001/a-pep.json
+CL-001,A-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-A-PRO,gs://kyc-triagem-demo/evidencias/CL-001/a-processos.json
+CL-002,B-CAD,CADASTRO,CONCLUIDA,MODERADO,2026-06-01T13:00:00Z,Setor declarado: criptoativos.,EV-B-CAD,gs://kyc-triagem-demo/evidencias/CL-002/b-cadastro.json
+CL-002,B-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Sem correspondência confirmada no snapshot sintético.,EV-B-SAN,gs://kyc-triagem-demo/evidencias/CL-002/b-sancoes.json
+CL-003,C-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-C-CAD,gs://kyc-triagem-demo/evidencias/CL-003/c-cadastro.json
+CL-003,C-SAN,SANCOES,CONCLUIDA,ALTO,2026-06-01T13:00:00Z,Identificador sintético coincide com entrada de sanção simulada.,EV-C-SAN,gs://kyc-triagem-demo/evidencias/CL-003/c-sancoes.json
+CL-004,D-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-D-CAD,gs://kyc-triagem-demo/evidencias/CL-004/d-cadastro.json
+CL-004,D-SAN,SANCOES,INDISPONIVEL,PENDENTE,2026-06-01T13:00:00Z,Consulta indisponível: não há resultado negativo.,EV-D-SAN,gs://kyc-triagem-demo/evidencias/CL-004/d-sancoes-indisponivel.json
+CL-005,E-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-E-CAD,gs://kyc-triagem-demo/evidencias/CL-005/e-cadastro.json
+CL-005,E-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-E-SAN,gs://kyc-triagem-demo/evidencias/CL-005/e-sancoes.json
+CL-005,E-PEP,PEP,CONCLUIDA,HOMONIMO,2026-06-01T13:00:00Z,"Nome idêntico ao da lista sintética, sem identificador coincidente. Não confirmado.",EV-E-PEP,gs://kyc-triagem-demo/evidencias/CL-005/e-pep-homonimo.json
+CL-005,E-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-E-PRO,gs://kyc-triagem-demo/evidencias/CL-005/e-processos.json
+CL-006,F-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-F-CAD,gs://kyc-triagem-demo/evidencias/CL-006/f-cadastro.json
+CL-006,F-SEC,PERMISSIBILIDADE,CONCLUIDA,BLOQUEIO,2026-06-01T13:00:00Z,SEC mock retorna VEDADO para o identificador sintético.,EV-F-SEC,gs://kyc-triagem-demo/evidencias/CL-006/f-permissibilidade.json
+CL-007,G-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-G-CAD,gs://kyc-triagem-demo/evidencias/CL-007/g-cadastro.json
+CL-007,G-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-G-SAN,gs://kyc-triagem-demo/evidencias/CL-007/g-sancoes-ausente.json
+CL-007,G-PEP,PEP,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-G-PEP,gs://kyc-triagem-demo/evidencias/CL-007/g-pep.json
+CL-007,G-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-G-PRO,gs://kyc-triagem-demo/evidencias/CL-007/g-processos.json
+CL-008,H-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-H-CAD,gs://kyc-triagem-demo/evidencias/CL-008/h-cadastro.json
+CL-008,H-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-H-SAN,gs://kyc-triagem-demo/evidencias/CL-008/h-sancoes.json
+CL-008,H-PEP,PEP,ERRO,PENDENTE,2026-06-01T13:00:00Z,Fonte sintética não respondeu dentro do tempo limite. Sem resultado.,EV-H-PEP,gs://kyc-triagem-demo/evidencias/CL-008/h-pep-erro.json
+CL-008,H-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-H-PRO,gs://kyc-triagem-demo/evidencias/CL-008/h-processos.json
+CL-009,I-CAD,CADASTRO,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Cadastro ativo; beneficiário final identificado.,EV-I-CAD,gs://kyc-triagem-demo/evidencias/CL-009/i-cadastro.json
+CL-009,I-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-I-SAN,gs://kyc-triagem-demo/evidencias/CL-009/i-sancoes.json
+CL-009,I-PEP,PEP,CONCLUIDA,ALTO,2026-06-01T13:00:00Z,"Pessoa exposta politicamente sintética ocupa cargo de administração, com identificador coincidente.",EV-I-PEP,gs://kyc-triagem-demo/evidencias/CL-009/i-pep.json
+CL-009,I-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-I-PRO,gs://kyc-triagem-demo/evidencias/CL-009/i-processos.json
+CL-010,J-CAD,CADASTRO,CONCLUIDA,ALTO,2026-06-01T13:00:00Z,Cadeia societária sintética termina em veículo no exterior; beneficiário final não identificável.,EV-J-CAD,gs://kyc-triagem-demo/evidencias/CL-010/j-cadastro.json
+CL-010,J-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-J-SAN,gs://kyc-triagem-demo/evidencias/CL-010/j-sancoes.json
+CL-010,J-PEP,PEP,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-J-PEP,gs://kyc-triagem-demo/evidencias/CL-010/j-pep.json
+CL-010,J-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-J-PRO,gs://kyc-triagem-demo/evidencias/CL-010/j-processos.json
+CL-011,K-CAD,CADASTRO,CONCLUIDA,MODERADO,2026-06-01T13:00:00Z,Setor declarado: comércio exterior.,EV-K-CAD,gs://kyc-triagem-demo/evidencias/CL-011/k-cadastro.json
+CL-011,K-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-K-SAN,gs://kyc-triagem-demo/evidencias/CL-011/k-sancoes.json
+CL-011,K-PEP,PEP,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-K-PEP,gs://kyc-triagem-demo/evidencias/CL-011/k-pep.json
+CL-011,K-MID,MIDIA,CONCLUIDA,MODERADO,2026-06-01T13:00:00Z,Publicação sintética cita a empresa em disputa comercial; conteúdo não confirmado por fonte primária.,EV-K-MID,gs://kyc-triagem-demo/evidencias/CL-011/k-midia.json
+CL-011,K-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-K-PRO,gs://kyc-triagem-demo/evidencias/CL-011/k-processos.json
+CL-012,L-CAD,CADASTRO,CONCLUIDA,MODERADO,2026-06-01T13:00:00Z,Situação cadastral sintética: SUSPENSA.,EV-L-CAD,gs://kyc-triagem-demo/evidencias/CL-012/l-cadastro.json
+CL-012,L-SAN,SANCOES,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-L-SAN,gs://kyc-triagem-demo/evidencias/CL-012/l-sancoes.json
+CL-012,L-PEP,PEP,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhuma correspondência confirmada no snapshot sintético.,EV-L-PEP,gs://kyc-triagem-demo/evidencias/CL-012/l-pep.json
+CL-012,L-PRO,PROCESSOS,CONCLUIDA,SEM_ACHADO,2026-06-01T13:00:00Z,Nenhum processo relevante no snapshot sintético.,EV-L-PRO,gs://kyc-triagem-demo/evidencias/CL-012/l-processos-inconsistente.json

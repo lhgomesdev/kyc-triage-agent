@@ -1,0 +1,162 @@
+{
+  "gs://kyc-triagem-demo/evidencias/CL-001/a-cadastro.json": {
+    "bytes": 280,
+    "sha256": "329f7b0e21dcfa2dd77a6fae5342e77383635261a0e1ec51f1e9369bbf146ed4"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-001/a-pep.json": {
+    "bytes": 285,
+    "sha256": "63b04c32751d2245c9e15b5e8f1bf0edd16fa49d0fd468d6d8d829f88dd5428f"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-001/a-processos.json": {
+    "bytes": 281,
+    "sha256": "175bd1779b1ea4abfc8c7355a72a0cffc1f7c213858465aa821229c5d2326296"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-001/a-sancoes.json": {
+    "bytes": 289,
+    "sha256": "e9abed54c27e379f5eb988b2d78aa61db73bee16d8a00999b205923d0ae166cb"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-002/b-cadastro.json": {
+    "bytes": 261,
+    "sha256": "f5dd5cc28c8a0edf1862f2f78093b7550d26098f86c0cea46c97deb0363052d7"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-002/b-sancoes.json": {
+    "bytes": 285,
+    "sha256": "148bc5363d04732474bec51a25206326ad8207980b43d4b1580edb6de3457bdd"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-003/c-cadastro.json": {
+    "bytes": 280,
+    "sha256": "67308f3eba7959e1e482a184c1caddb48ebfae96a8812102325387890d1ccbbe"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-003/c-sancoes.json": {
+    "bytes": 297,
+    "sha256": "6552cb69af51530e081cef0d9a90aacb82d0b2b0051b27163653c2418c94c25f"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-004/d-cadastro.json": {
+    "bytes": 280,
+    "sha256": "2b4a1a6aac2578035bc7a6bdfe4aedf78061653881d8ef8de76db30b95bac528"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-004/d-sancoes-indisponivel.json": {
+    "bytes": 285,
+    "sha256": "ea15b58569e37eb3d726487fd4aca044ba1d21671e6f83f74f2f90427eff3a65"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-005/e-cadastro.json": {
+    "bytes": 280,
+    "sha256": "fd10bf86a97519d3eda16be48580cc3cebf5537889819455c539bc32c0d6212c"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-005/e-pep-homonimo.json": {
+    "bytes": 312,
+    "sha256": "9067e0c3cca5c08057d78a0486ed12a8b693046a7f77abed0271cbd386e47e84"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-005/e-processos.json": {
+    "bytes": 281,
+    "sha256": "10b8cfc43bcf7234fffb80045fa82c2d39dc5250fdb192905a5155f5532791f3"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-005/e-sancoes.json": {
+    "bytes": 289,
+    "sha256": "9d0e6425bfa11476d8e48a12882d48e93ed236c0263ef558ce3a4acfd4820b65"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-006/f-cadastro.json": {
+    "bytes": 280,
+    "sha256": "c9b86d1c22ac8e02a39d9438763008daba447c691eea8fce0fd1533e95b802a5"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-006/f-permissibilidade.json": {
+    "bytes": 295,
+    "sha256": "bfd4d79fee2a9459e26005aca65079351690089a1c9f6c3f36cff88803270bd7"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-007/g-cadastro.json": {
+    "bytes": 280,
+    "sha256": "c5d007c10fb02e9a27a441811e83675f07d66b7fdacb38159c6216ab56db4236"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-007/g-pep.json": {
+    "bytes": 285,
+    "sha256": "8a4f03136ca2c35b89008099477de82aac180e77147caf7b93dd07a87c2c2d58"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-007/g-processos.json": {
+    "bytes": 281,
+    "sha256": "f342ebd11c1fca72eaa0533a6063d2ec83772d701b24afd226d28d6a4fe6b1bc"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-008/h-cadastro.json": {
+    "bytes": 280,
+    "sha256": "a2ef97b97d163bd4681847e9ac48cc214121a2868a30b03f7320f945c071cade"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-008/h-pep-erro.json": {
+    "bytes": 291,
+    "sha256": "1397304f445732746db41b92b3d6ba21e4f26f06c449adeda1bd2ec40ae95fa7"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-008/h-processos.json": {
+    "bytes": 281,
+    "sha256": "b21453bb72c8bb26c9c2fc589d00c3a83b60a1bb10d5c5396c5ab4034a1bd07a"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-008/h-sancoes.json": {
+    "bytes": 289,
+    "sha256": "f0118e13f8d3367d4048f3f9387123f0eb339c6bb43ac445801b19255fc75224"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-009/i-cadastro.json": {
+    "bytes": 280,
+    "sha256": "b9bffa8893d297dffc5bfc2ce51613e242f0945293d3f4129b7e2c4a89046460"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-009/i-pep.json": {
+    "bytes": 328,
+    "sha256": "3f087a0bc136e5e245ad89dfea7f08b3ed570fb44dc46c346d5937316f9329f0"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-009/i-processos.json": {
+    "bytes": 281,
+    "sha256": "7af20317011bab00b804a5863c1758c0b26609631898c588c8996eda9cfca21d"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-009/i-sancoes.json": {
+    "bytes": 289,
+    "sha256": "681b703e7b9bc493df2da60bbc3839cce12316b3d2095a767c0eefeef6ffae1a"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-010/j-cadastro.json": {
+    "bytes": 334,
+    "sha256": "121e98473a6e974f56d81cd05d477ad50a6043301d7f40b43373aaf3224885ce"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-010/j-pep.json": {
+    "bytes": 285,
+    "sha256": "34900719b93b733bb875abff9a98da26ea389b9c8603dc6c697be3bca35c25c4"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-010/j-processos.json": {
+    "bytes": 281,
+    "sha256": "002d2f3d6629e11dabbfbaaaabb7e65f0d4c94251c9d38c93a1e5ddf005b1da0"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-010/j-sancoes.json": {
+    "bytes": 289,
+    "sha256": "6cec1ff0616212e19a7ec40bebbf4f6bb2a2f442043478d6de3f0ca09968c5f4"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-011/k-cadastro.json": {
+    "bytes": 267,
+    "sha256": "18e0bfe1b64661c23c944b27b36b999a5f09b9764feeba1dd00215dca8f08a1f"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-011/k-midia.json": {
+    "bytes": 335,
+    "sha256": "47c2365075e5461e2f36368bcdc76265657ba61e5e3fe4023d63778754eb53a1"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-011/k-pep.json": {
+    "bytes": 285,
+    "sha256": "18da4d5a6952288d3fafe0179a6dd6e4e5371e0bc83b48f663a8875c705701a3"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-011/k-processos.json": {
+    "bytes": 281,
+    "sha256": "931044210a5618308880df6074a9b4b0c7713bf3dca8906f177bff1bdf642837"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-011/k-sancoes.json": {
+    "bytes": 289,
+    "sha256": "7fdfe30251284440b53c1942a352080a955e98b76d7b1993f3bc7b15d30808a4"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-012/l-cadastro.json": {
+    "bytes": 273,
+    "sha256": "6e231ed89d4fec24fb88e0c39903090677cfe4d2dfcacc546fd1d792e0f0f9c5"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-012/l-pep.json": {
+    "bytes": 285,
+    "sha256": "d291537f19d0359c282ce69c31f19f2adcc4cb7c080af57e55e4fe5f5b9dd221"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-012/l-processos-inconsistente.json": {
+    "bytes": 555,
+    "sha256": "a7fb11368e2f435f7db208595c5ffbab7d92a1923ea9eb51b87a15f615e315ec"
+  },
+  "gs://kyc-triagem-demo/evidencias/CL-012/l-sancoes.json": {
+    "bytes": 289,
+    "sha256": "e97ec16ba4776c78c62564df317ec86e5fab0c6b5caf02782721782932c529d8"
+  }
+}

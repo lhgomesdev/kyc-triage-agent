@@ -1,0 +1,60 @@
+{
+  "ID-SINTETICO-001": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-002": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-003": {
+    "status": "PERMITIDO_COM_RESTRICOES",
+    "restricoes": [
+      {
+        "codigo": "IND-01",
+        "descricao": "Serviço sujeito a revisão de independência"
+      }
+    ]
+  },
+  "ID-SINTETICO-004": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-005": {
+    "status": "VEDADO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-006": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-007": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-008": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-009": {
+    "status": "PERMITIDO_COM_RESTRICOES",
+    "restricoes": [
+      {
+        "codigo": "IND-02",
+        "descricao": "Serviço de auditoria sujeito a revisão de independência"
+      }
+    ]
+  },
+  "ID-SINTETICO-010": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-011": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  },
+  "ID-SINTETICO-012": {
+    "status": "PERMITIDO",
+    "restricoes": []
+  }
+}

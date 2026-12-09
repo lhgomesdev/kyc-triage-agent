@@ -1,0 +1,21 @@
+[project]
+name = "kyc-triage-agent"
+version = "0.1.0"
+description = "Agente de triagem KYC/AML com classificação determinística e LLM só para redigir o parecer (dados 100% sintéticos)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+# Opcionais (a demo e os testes principais NÃO precisam deles). Versões verificadas em ambiente de teste:
+adk = ["google-adk==2.11.0"]  # agente ADK; tests/e2e/test_adk.py roda se estiver instalado
+gemini = ["google-genai==2.29.0"]  # RedatorGemini (já vem com o google-adk)
+# Opcionais, só para rodar no GCP de verdade; sem versão fixada:
+#   google-cloud-bigquery, google-cloud-storage
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

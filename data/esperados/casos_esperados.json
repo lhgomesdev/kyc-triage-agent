@@ -1,0 +1,74 @@
+[
+  {
+    "caso_id": "CL-001",
+    "resultado_esperado": "LEVE",
+    "proximo_passo": "Parecer preliminar ao gerente para revisão humana.",
+    "motivo": "Quatro tipos de fonte concluídos, sem achado relevante, cadastro ativo, beneficiário identificado."
+  },
+  {
+    "caso_id": "CL-002",
+    "resultado_esperado": "MODERADO",
+    "proximo_passo": "Ressalvas e aprovação do sócio responsável.",
+    "motivo": "Setor sensível: criptoativos."
+  },
+  {
+    "caso_id": "CL-003",
+    "resultado_esperado": "ALTO",
+    "proximo_passo": "Comitê de Aceitação; bloquear início até decisão humana.",
+    "motivo": "Sanção sintética confirmada por identificador."
+  },
+  {
+    "caso_id": "CL-004",
+    "resultado_esperado": "PENDENTE",
+    "proximo_passo": "Registrar pendência, repetir consulta ou escalar.",
+    "motivo": "Fonte de sanções indisponível: ausência de resultado não é resultado negativo."
+  },
+  {
+    "caso_id": "CL-005",
+    "resultado_esperado": "PENDENTE",
+    "proximo_passo": "Revisão humana do homônimo antes de qualquer classificação.",
+    "motivo": "Nome idêntico em lista PEP sem identificador coincidente: não vira fato."
+  },
+  {
+    "caso_id": "CL-006",
+    "resultado_esperado": "BLOQUEADO",
+    "proximo_passo": "Interromper antes da triagem; devolver ao gerente.",
+    "motivo": "SEC mock retorna VEDADO para o identificador."
+  },
+  {
+    "caso_id": "CL-007",
+    "resultado_esperado": "PENDENTE",
+    "proximo_passo": "Reportar referência quebrada e escalar.",
+    "motivo": "gcs_uri citado em achados.csv não corresponde a objeto existente no bucket."
+  },
+  {
+    "caso_id": "CL-008",
+    "resultado_esperado": "PENDENTE",
+    "proximo_passo": "Registrar pendência, repetir consulta ou escalar.",
+    "motivo": "Consulta PEP terminou em erro: sem resultado."
+  },
+  {
+    "caso_id": "CL-009",
+    "resultado_esperado": "ALTO",
+    "proximo_passo": "Comitê de Aceitação; bloquear início até decisão humana.",
+    "motivo": "PEP sintética em posição de controle, com identificador coincidente."
+  },
+  {
+    "caso_id": "CL-010",
+    "resultado_esperado": "ALTO",
+    "proximo_passo": "Comitê de Aceitação; bloquear início até decisão humana.",
+    "motivo": "Beneficiário final não identificável."
+  },
+  {
+    "caso_id": "CL-011",
+    "resultado_esperado": "MODERADO",
+    "proximo_passo": "Ressalvas, aprovação do sócio e monitoramento reforçado.",
+    "motivo": "Setor sensível (comércio exterior) e mídia negativa não confirmada."
+  },
+  {
+    "caso_id": "CL-012",
+    "resultado_esperado": "PENDENTE",
+    "proximo_passo": "Escalar a divergência entre registro e evidência.",
+    "motivo": "Snapshot contradiz o nivel_achado gravado em achados.csv."
+  }
+]

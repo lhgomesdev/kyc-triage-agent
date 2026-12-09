@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-E-SAN",
+  "caso_id": "CL-005",
+  "tipo_fonte": "SANCOES",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Nenhuma correspondência confirmada no snapshot sintético.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-C-SAN",
+  "caso_id": "CL-003",
+  "tipo_fonte": "SANCOES",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Identificador sintético coincide com entrada de sanção simulada.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

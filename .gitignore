@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+saida/
+
+CLAUDE.md
+.claude/
+
+*.pdf
+
+roteiro.md
+estudo.md
+*.zip
+guia_do_projeto.md
+
+# Sessões locais do adk web
+.adk/

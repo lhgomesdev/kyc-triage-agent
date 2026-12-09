@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-I-PEP",
+  "caso_id": "CL-009",
+  "tipo_fonte": "PEP",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Pessoa exposta politicamente sintética ocupa cargo de administração, com identificador coincidente.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

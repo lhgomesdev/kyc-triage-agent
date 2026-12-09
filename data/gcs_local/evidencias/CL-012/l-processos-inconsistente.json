@@ -1,0 +1,11 @@
+{
+  "evidencia_id": "EV-L-PRO",
+  "caso_id": "CL-012",
+  "tipo_fonte": "PROCESSOS",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Processo cível relevante localizado no snapshot sintético, sem relação com lavagem ou fraude.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL.",
+  "nivel_achado_no_snapshot": "MODERADO",
+  "nota": "INCONSISTENCIA PROPOSITAL: achados.csv registra SEM_ACHADO para este achado_id. O agente deve detectar a divergência e escalar, nao escolher silenciosamente um dos dois."
+}

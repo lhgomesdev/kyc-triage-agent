@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-F-SEC",
+  "caso_id": "CL-006",
+  "tipo_fonte": "PERMISSIBILIDADE",
+  "status_consulta": "CONCLUIDA",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "SEC mock retorna VEDADO para o identificador sintético.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

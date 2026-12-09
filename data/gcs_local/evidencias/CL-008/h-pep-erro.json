@@ -1,0 +1,9 @@
+{
+  "evidencia_id": "EV-H-PEP",
+  "caso_id": "CL-008",
+  "tipo_fonte": "PEP",
+  "status_consulta": "ERRO",
+  "consultado_em": "2026-06-01T13:00:00Z",
+  "trecho": "Fonte sintética não respondeu dentro do tempo limite. Sem resultado.",
+  "aviso": "SNAPSHOT SINTETICO. NAO E CONSULTA REAL."
+}

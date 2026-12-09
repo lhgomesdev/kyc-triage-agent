@@ -1,0 +1,13 @@
+caso_id,cnpj,razao_social,setor,situacao,beneficiario_final_identificado,servicos,linha_de_servico,valor_estimado,gerente,socio
+"CL-001","ID-SINTETICO-001","Aurora Teste Ltda.","serviços administrativos","ATIVA","true","Automação de contas a pagar","Consultoria","420000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-002","ID-SINTETICO-002","Horizonte Teste Ltda.","criptoativos","ATIVA","true","Diagnóstico de controles","Consultoria","250000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-003","ID-SINTETICO-003","Brisa Teste Ltda.","comércio","ATIVA","true","Auditoria de processos","Auditoria","390000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-004","ID-SINTETICO-004","Vale Teste Ltda.","serviços","ATIVA","true","Mapeamento de operações","Consultoria","180000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-005","ID-SINTETICO-006","Aurora Teste Participações Ltda.","serviços administrativos","ATIVA","true","Revisão de contratos","Consultoria","210000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-006","ID-SINTETICO-005","Meridiano Teste S.A.","serviços financeiros","ATIVA","true","Auditoria independente","Auditoria","540000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-007","ID-SINTETICO-007","Campo Teste Ltda.","agronegócio","ATIVA","true","Diagnóstico fiscal","Tributário","160000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-008","ID-SINTETICO-008","Porto Teste Ltda.","logística","ATIVA","true","Mapeamento de controles","Consultoria","230000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-009","ID-SINTETICO-009","Cume Teste S.A.","infraestrutura","ATIVA","true","Auditoria de obras","Auditoria","780000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-010","ID-SINTETICO-010","Névoa Teste Holding Ltda.","participações","ATIVA","false","Due diligence contábil","Consultoria","300000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-011","ID-SINTETICO-011","Maré Teste Comércio Exterior Ltda.","comércio exterior","ATIVA","true","Revisão aduaneira","Tributário","195000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
+"CL-012","ID-SINTETICO-012","Pedra Teste Ltda.","construção","SUSPENSA","true","Revisão de provisões","Auditoria","145000","gerente.ficticio@exemplo.invalid","socio.ficticio@exemplo.invalid"
